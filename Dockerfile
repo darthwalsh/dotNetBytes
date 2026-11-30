@@ -15,8 +15,6 @@ RUN dotnet restore
 RUN dotnet publish -c Release -o /app
 
 
-# MAYBE add a unit test layer, once linux OS is supported: https://github.com/darthwalsh/dotNetBytes/compare/main...linux
-
 FROM mcr.microsoft.com/dotnet/aspnet:${DOTNET_SDK_VERSION}
 ENV ASPNETCORE_ENVIRONMENT=Production
 EXPOSE 8080

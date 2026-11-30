@@ -139,14 +139,6 @@ namespace Tests
     //MAYBE try out unmanaged exports library? https://sites.google.com/site/robertgiesecke/Home/uploads/unmanagedexports with https://www.nuget.org/packages/UnmanagedExports
     // or maybe CIL can export unmanaged functions
 
-    /* Testing, for compiling C# and IL:
-      - OSX use dotnet core
-      - MAYBE Linux use mono
-      - Windows use .NET Framework
-    */
-
-    // MAYBE, use DataTestMethod (could that simplify above? ) https://www.meziantou.net/mstest-v2-data-tests.htm
-
     // MAYBE implement tests for the ECMA sample programs, and check the results are reasonable: https://github.com/stakx/ecma-335/blob/master/docs/vi.b-sample-programs.md
 
     static string ilasm {

@@ -126,12 +126,5 @@ fly deploy
 
 - [x] Update to .NET 10 because .NET 8 is EOL
 - [ ] Implement all [TODOs for Lib](Lib/Program.cs) and [Tests](Tests/AssemblyBytesTests.cs)
-- [ ] Get `dotnet test` working on linux
-  - CloudFlare [build configuration](https://developers.cloudflare.com/pages/platform/build-configuration)
-  - CloudFlare [Blazor guide](https://developers.cloudflare.com/pages/framework-guides/deploy-a-blazor-site/) showing dotnet bootstrap
-  - CloudFlare [Deploying "anything"](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/)
-  - CloudFlare [current build image OS](https://github.com/cloudflare/pages-build-image/discussions/1):  Ubuntu 16.04 (xenial) but might upgrade to 22.04 (jammy) and dotnet 6.0.5
+- [ ] Testing strategy: see [Tests/README.md](Tests/README.md#test-strategy)
 - MAYBE bundle as a vscode extension?
-- [ ] Add macOS to CI/CD
-    - [ ] check required depenencies in https://www.appveyor.com/docs/macos-images-software/
-    - [ ] check really free tier; add to https://github.com/jixserver/free-for-dev?tab=readme-ov-file#ci--cd
