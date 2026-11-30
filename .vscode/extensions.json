@@ -1,7 +1,11 @@
 {
   "recommendations": [
+    // VS Code: ms-dotnettools.csharp + dotnet-test-explorer.
+    // Cursor: install nromanov.dotrush instead (LSP, test list/run/debug) and disable anysphere.csharp.
+    // Microsoft's C# extension is licensed for VS Code only, so dotnet-test-explorer can't activate in Cursor (it depends on it).
     "ms-dotnettools.csharp",
     "formulahendry.dotnet-test-explorer",
+    "nromanov.dotrush",
     "soltys.vscode-il",
     "ryanluker.vscode-coverage-gutters",
     "ms-vscode.hexeditor",
